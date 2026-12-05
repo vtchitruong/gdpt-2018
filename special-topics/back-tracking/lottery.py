@@ -39,6 +39,9 @@ if __name__ == '__main__':
     # Số lượng bộ hoàn chỉnh cần in ra
     m = int(input('Nhập số lượng tổ hợp: '))
 
+    # Số nhỏ nhất trong bộ
+    start = int(input('Nhập số nhỏ nhất trong bộ: '))
+
     # Khởi tạo danh sách chứa m bộ kết quả
     solutions = []
 
@@ -46,8 +49,8 @@ if __name__ == '__main__':
     option = []
 
     # Gọi hàm generate_lottery
-    generate_lottery(option, start=1)
+    generate_lottery(option, start)
 
     # In ra các bộ kết quả trong solutions
-    for index, s in enumerate(solutions, start=1):
+    for index, s in enumerate(solutions, 1):
         print(f'Bộ số {index:03d}: {s}')
