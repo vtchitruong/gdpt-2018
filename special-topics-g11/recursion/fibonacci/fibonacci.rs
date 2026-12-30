@@ -21,9 +21,12 @@ fn main() {
     let mut input = String::new();
     io::stdin()
         .read_line(&mut input)
-        .expect("Không thể đọc dữ liệu.");
+        .expect("Không thể đọc dữ liệu");
 
-    let number: i64 = input.trim().parse().expect("Please enter a valid integer");
+    let number: i64 = input
+        .trim()
+        .parse()
+        .expect("Vui lòng nhập một số nguyên hợp lệ");
 
     let result = fibonacci(number);
 
